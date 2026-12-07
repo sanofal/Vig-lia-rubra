@@ -1,0 +1,38 @@
+VIGÍLIA RUBRA - SERVIDOR MULTIPLAYER
+
+O QUE ESTE PROTÓTIPO FAZ
+- Cria salas com código de 6 caracteres.
+- Lista as salas disponíveis.
+- Permite entrar em uma sala pelo código.
+- Aceita até 6 jogadores por sala.
+- Transmite posição e direção dos jogadores para que apareçam uns aos outros.
+
+O QUE AINDA NÃO É SINCRONIZADO
+Este primeiro multiplayer sincroniza o lobby e a presença/movimento dos jogadores.
+A IA do Mimic, portas, itens, munição, geradores, dano, tiros e objetivos ainda são
+simulados separadamente em cada aparelho. Portanto, ainda não é uma partida cooperativa
+com o mundo inteiro compartilhado.
+
+COMO INICIAR O SERVIDOR
+1. Instale Node.js 18 ou mais recente no computador.
+2. Abra um terminal nesta pasta.
+3. Execute: npm install
+4. Execute: npm start
+5. O servidor ficará disponível na porta 3000.
+
+TESTE NA MESMA REDE WI-FI
+- Descubra o IP local do computador que está rodando o servidor.
+- Nos aparelhos, abra o HTML multiplayer.
+- No campo "Endereço do servidor", digite http://IP-DO-COMPUTADOR:3000
+- Um jogador toca em "Criar sala" e compartilha o código.
+- Os outros digitam o mesmo endereço, colocam o código e tocam em "Entrar na sala".
+
+PARA JOGAR PELA INTERNET
+O servidor Node.js precisa ficar hospedado em um serviço que aceite aplicações Node.js
+com WebSocket/Socket.IO. Depois de publicar, copie a URL HTTPS pública fornecida pelo
+serviço e cole no campo "Endereço do servidor" dentro do jogo.
+
+IMPORTANTE
+O arquivo HTML sozinho não hospeda partidas. O servidor precisa continuar ligado para
+que os jogadores se conectem. Não use localhost nos celulares dos seus amigos: localhost
+sempre aponta para o próprio aparelho em que foi digitado.
